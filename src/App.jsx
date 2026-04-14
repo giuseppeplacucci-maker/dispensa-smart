@@ -3,7 +3,7 @@ import { useState, useEffect, useRef } from "react";
 const STORAGE_KEY = "dispensa_smart_inventory";
 const SHOPPING_KEY = "dispensa_smart_shopping";
 const GEMINI_KEY_STORAGE = "dispensa_smart_gemini_key";
-const GEMINI_MODEL = "gemini-2.0-flash-exp";
+const GEMINI_MODEL = "gemini-2.5-flash";
 const GEMINI_BASE = "https://generativelanguage.googleapis.com/v1beta/models";
 
 // ============================================================
